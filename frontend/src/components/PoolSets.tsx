@@ -128,7 +128,7 @@ function SetEditorModal({
       }}
     >
       <div
-        className="fixed inset-0 bg-black/70 backdrop-blur-sm"
+        className="fixed inset-0 bg-black/70 backdrop-blur-xs"
         style={{ top: 0, left: 0, right: 0, bottom: 0 }}
         onClick={onClose}
         aria-hidden

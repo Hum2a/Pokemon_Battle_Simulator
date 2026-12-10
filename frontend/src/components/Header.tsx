@@ -4,7 +4,7 @@ import { useApp } from "../context/AppContext";
 export function Header() {
   const { status } = useApp();
   return (
-    <header className="flex items-center justify-between mb-8 pb-6 border-b border-[var(--border)] backdrop-blur-sm">
+    <header className="flex items-center justify-between mb-8 pb-6 border-b border-[var(--border)] backdrop-blur-xs">
       <motion.h1
         className="m-0 text-3xl sm:text-4xl font-display font-extrabold tracking-tight"
         initial={{ opacity: 0, x: -20 }}

@@ -304,8 +304,8 @@ export function TeamBuilder() {
     appendLog(`Exported ${team.length} Pokemon(s) to editor.`);
   };
 
-  const inputCls = "bg-[var(--bg-input)] border border-[var(--border)] rounded-lg px-3 py-2.5 text-[var(--text)] transition-all focus:outline-none focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]";
-  const selectCls = "bg-[var(--bg-input)] border border-[var(--border)] rounded-lg px-3 py-2.5 text-[var(--text)] font-mono text-sm min-w-[140px] transition-all focus:outline-none focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]";
+  const inputCls = "bg-[var(--bg-input)] border border-[var(--border)] rounded-lg px-3 py-2.5 text-[var(--text)] transition-all focus:outline-hidden focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]";
+  const selectCls = "bg-[var(--bg-input)] border border-[var(--border)] rounded-lg px-3 py-2.5 text-[var(--text)] font-mono text-sm min-w-[140px] transition-all focus:outline-hidden focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]";
   const labelCls = "flex flex-col gap-1.5 text-sm font-medium text-[var(--text)]";
 
   const matches = getDropdownMatches();

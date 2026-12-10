@@ -53,7 +53,7 @@ export function FileEditor() {
           <select
             value={editorPath}
             onChange={(e) => setEditorPath(e.target.value)}
-            className="bg-[var(--bg-input)] border border-[var(--border)] rounded-lg px-3 py-2.5 text-[var(--text)] min-w-[220px] transition-all focus:outline-none focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]"
+            className="bg-[var(--bg-input)] border border-[var(--border)] rounded-lg px-3 py-2.5 text-[var(--text)] min-w-[220px] transition-all focus:outline-hidden focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]"
           >
             {FILE_OPTIONS.map((opt) => (
               <option key={opt} value={opt}>{opt}</option>
@@ -81,7 +81,7 @@ export function FileEditor() {
         value={editorContent}
         onChange={(e) => setEditorContent(e.target.value)}
         placeholder="Load a file to edit..."
-        className="w-full font-mono text-sm bg-[var(--bg-input)] border border-[var(--border)] rounded-xl p-4 min-h-[220px] text-[var(--text)] placeholder:text-[var(--text-muted)]/70 focus:outline-none focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)] focus:ring-opacity-50 transition-all resize-y focus:shadow-[0_0_0_1px_rgba(0,245,255,0.3)]"
+        className="w-full font-mono text-sm bg-[var(--bg-input)] border border-[var(--border)] rounded-xl p-4 min-h-[220px] text-[var(--text)] placeholder:text-[var(--text-muted)]/70 focus:outline-hidden focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]/50 transition-all resize-y focus:shadow-[0_0_0_1px_rgba(0,245,255,0.3)]"
       />
     </Panel>
   );
