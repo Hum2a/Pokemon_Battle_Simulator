@@ -16,7 +16,7 @@ This project adheres to the [Contributor Covenant Code of Conduct](CODE_OF_CONDU
 
 2. **Set up the environment** (see [README.md](README.md#requirements)):
    - Python 3.10+ with `pip install -r requirements.txt`
-   - Node.js 20+ for frontend and Pokemon Showdown
+   - Node.js 20.19+ or 22.12+ for the frontend (Vite 8) and Pokemon Showdown
    - Build Pokemon Showdown: `cd pokemon-showdown && npm install && node build`
    - Build frontend: `cd frontend && npm install && npm run build`
 

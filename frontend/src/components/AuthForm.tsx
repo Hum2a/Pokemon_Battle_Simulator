@@ -124,7 +124,7 @@ export function AuthForm({
           className={cn(
             "w-full px-4 py-2.5 rounded-lg bg-[var(--bg-input)] border border-[var(--border)]",
             "text-[var(--text)] placeholder:text-[var(--text-muted)]",
-            "focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/50 focus:border-[var(--primary)]"
+            "focus:outline-hidden focus:ring-2 focus:ring-[var(--primary)]/50 focus:border-[var(--primary)]"
           )}
           placeholder="you@example.com"
         />
@@ -144,7 +144,7 @@ export function AuthForm({
           className={cn(
             "w-full px-4 py-2.5 rounded-lg bg-[var(--bg-input)] border border-[var(--border)]",
             "text-[var(--text)] placeholder:text-[var(--text-muted)]",
-            "focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/50 focus:border-[var(--primary)]"
+            "focus:outline-hidden focus:ring-2 focus:ring-[var(--primary)]/50 focus:border-[var(--primary)]"
           )}
           placeholder="••••••••"
         />

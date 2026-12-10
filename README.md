@@ -3,7 +3,7 @@
 [![CI](https://github.com/cRz-Shadows/Pokemon_Trainer_Tournament_Simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/cRz-Shadows/Pokemon_Trainer_Tournament_Simulator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![Node.js 20+](https://img.shields.io/badge/node-20+-green.svg)](https://nodejs.org/)
+[![Node.js 20.19+](https://img.shields.io/badge/node-20.19+-green.svg)](https://nodejs.org/)
 
 Large-scale Pokémon Showdown simulations: trainer vs trainer, Pokémon vs leaders, and 1v1 matchup matrices. Parses results to PNG/CSV. Web UI for config, team building, and running simulations.
 
@@ -21,7 +21,7 @@ Large-scale Pokémon Showdown simulations: trainer vs trainer, Pokémon vs leade
 
 ## Requirements
 * Python (tested on version 3.10.12, but any Python 3 version should suffice)
-* Node.js (tested on node 21.1.0 / npm 8.10.2, but any version should suffice)
+* Node.js 20.19+ or 22.12+ (Vite 8 does not run on Node 20.0–20.18 or Node 21)
 * The following python libraries:
     * json
     * itertools

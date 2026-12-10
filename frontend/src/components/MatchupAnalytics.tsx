@@ -833,7 +833,7 @@ function MatchupHeatmapPreview({ data, expanded }: { data: MatchupData; expanded
               {row.map((val, j) => (
                 <div
                   key={`${i}-${j}`}
-                  className="rounded-sm flex items-center justify-center text-[9px] font-medium"
+                  className="rounded-xs flex items-center justify-center text-[9px] font-medium"
                   style={{
                     backgroundColor:
                       Number.isNaN(val) || val === undefined
@@ -1182,7 +1182,7 @@ function BattleReplay({ log, matchup, winner }: { log: string; matchup: string; 
           <div className="font-semibold text-[var(--primary)] truncate">{p1Name}</div>
           <div className="text-xs text-[var(--text-muted)] mt-0.5">Player 1</div>
         </div>
-        <div className="flex-shrink-0 px-2 py-1 rounded-lg bg-[var(--bg-input)] text-sm font-medium text-[var(--text-muted)]">
+        <div className="shrink-0 px-2 py-1 rounded-lg bg-[var(--bg-input)] text-sm font-medium text-[var(--text-muted)]">
           VS
         </div>
         <div className="flex-1 min-w-0 text-right">
@@ -1537,7 +1537,7 @@ function RankingsCard({ data }: { data: MatchupData }) {
         >
           <div
             className={cn(
-              "flex-shrink-0 w-9 h-9 rounded-lg flex items-center justify-center font-bold text-sm shadow-lg",
+              "shrink-0 w-9 h-9 rounded-lg flex items-center justify-center font-bold text-sm shadow-lg",
               "bg-gradient-to-br",
               getRankStyle(r.rank)
             )}
@@ -1552,7 +1552,7 @@ function RankingsCard({ data }: { data: MatchupData }) {
               <span>{r.total} battles</span>
             </div>
           </div>
-          <div className="flex-shrink-0 w-24">
+          <div className="shrink-0 w-24">
             <div className="h-2 rounded-full bg-[var(--border)]/50 overflow-hidden">
               <motion.div
                 initial={{ width: 0 }}
@@ -1622,7 +1622,7 @@ function SearchableMatchupTable({ data }: { data: MatchupData }) {
         placeholder="Filter by Pokemon name..."
         value={filter}
         onChange={(e) => setFilter(e.target.value)}
-        className="w-full px-3 py-2 rounded-lg bg-[var(--bg-panel)] border border-[var(--border)] text-[var(--text)] text-sm placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--primary)]"
+        className="w-full px-3 py-2 rounded-lg bg-[var(--bg-panel)] border border-[var(--border)] text-[var(--text)] text-sm placeholder-[var(--text-muted)] focus:outline-hidden focus:border-[var(--primary)]"
       />
       <div className="overflow-x-auto max-h-64 overflow-y-auto rounded-lg border border-[var(--border)]/50">
         <table className="w-full text-sm">

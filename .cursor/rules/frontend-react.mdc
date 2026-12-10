@@ -8,7 +8,7 @@ alwaysApply: false
 
 ## Stack
 
-- React 19, TypeScript, Vite 5, Tailwind CSS, framer-motion.
+- React 19, TypeScript, Vite 8, Tailwind CSS 4, framer-motion.
 - API calls via `api.ts` (proxied to `/api` in dev).
 
 ## Components

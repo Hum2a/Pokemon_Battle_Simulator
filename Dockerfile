@@ -2,7 +2,7 @@
 # Multi-stage build: Node for frontend + pokemon-showdown, Python for runtime
 
 # Stage 1: Build React frontend
-FROM node:20-slim AS frontend-builder
+FROM node:20.19-slim AS frontend-builder
 ARG VITE_SUPABASE_URL
 ARG VITE_SUPABASE_PUBLISHABLE_KEY
 ENV VITE_SUPABASE_URL=$VITE_SUPABASE_URL
@@ -15,7 +15,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # Stage 2: Build pokemon-showdown (git submodule)
-FROM node:20-slim AS ps-builder
+FROM node:20.19-slim AS ps-builder
 RUN apt-get update && apt-get install -y --no-install-recommends git ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app

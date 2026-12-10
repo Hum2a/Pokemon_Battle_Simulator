@@ -88,7 +88,7 @@ function AppContent() {
           initial="hidden"
           animate="show"
         >
-          <header className="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-[var(--border)] backdrop-blur-sm">
+          <header className="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-[var(--border)] backdrop-blur-xs">
             <div className="flex items-center gap-4 min-w-0 shrink">
               <NavLink
                 to="/"
